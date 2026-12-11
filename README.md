@@ -21,8 +21,6 @@ I build full-stack products from backend design through frontend integration, wi
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
----
-
 <h2><img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGpmcG5rNGFnMjRvYWYxaW04ZmZvNGZ6YTVoZDdtc3R5ZGRobTBjMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fvT2uzkzsSWmmkvl5g/giphy.gif" width="24" alt="" /> About me</h2>
 
 <img align="right" width="220" src="https://media.giphy.com/media/aWclbRb938Tc8FFAvH/giphy.gif" alt="Animated coding illustration" />
@@ -62,8 +60,6 @@ I work across the full product lifecycle—from shaping backend domains and APIs
 
 **AI-assisted development**  
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-CC785C?style=flat-square&logo=anthropic&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white) ![Spec Kit](https://img.shields.io/badge/Spec--kit-168C87?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
