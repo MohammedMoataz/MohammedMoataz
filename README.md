@@ -19,6 +19,10 @@ I build full-stack products from backend design through frontend integration, wi
 
 </div>
 
+<div align="center">
+  <img src="./game.svg" width="100%" alt="Animated game: Mohammed shoots falling bugs and ships software engineering concepts" />
+</div>
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <h2><img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGpmcG5rNGFnMjRvYWYxaW04ZmZvNGZ6YTVoZDdtc3R5ZGRobTBjMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fvT2uzkzsSWmmkvl5g/giphy.gif" width="24" alt="" /> About me</h2>
